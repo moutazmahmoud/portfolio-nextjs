@@ -37,7 +37,7 @@
 } */
 
 :root {
-  --background: #141414;
+  --background: #11071f;
   --foreground: #ffffff;
   --radius-field: 0.5rem;
 }
@@ -45,7 +45,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
