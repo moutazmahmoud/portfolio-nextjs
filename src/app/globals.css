@@ -41,13 +41,14 @@
   --foreground: #ffffff;
   --radius-field: 0.5rem;
 }
-
+/* 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
-}
+  --font-mono: var(--font-poppins);
+} */
 
 @media (prefers-color-scheme: dark) {
   :root {
@@ -58,9 +59,18 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-width: none;
 }
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+.poppins-text {
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  font-weight: 600;
+}
+
+.plus-text {
+  font-family: var(--font-plus-jakarta), system-ui, sans-serif;
 }

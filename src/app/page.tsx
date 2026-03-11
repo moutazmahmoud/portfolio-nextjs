@@ -1,4 +1,4 @@
-import WorkExperience from "@/components/WorkExperience";
+import WorkExperience from "@/components/WorkExperienceSection";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import SkillsSection from "@/components/SkillsSection";

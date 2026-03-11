@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
-import { Preahvihear, Plus_Jakarta_Sans } from "next/font/google";
+import { Preahvihear, Plus_Jakarta_Sans, Poppins } from "next/font/google";
 import "./globals.css";
 
 const preahvihear = Preahvihear({
   subsets: ["latin"],
   weight: ["400"], // Preahvihear only has 400 (regular)
+});
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["600"],
+  variable: "--font-poppins",
+  display: "swap",
 });
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -26,7 +32,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={preahvihear.className}>{children}</body>
+      <body className={`${preahvihear.className} ${poppins.variable} ${plusJakarta.variable}`}>
+        {children}
+      </body>
     </html>
   );
 }

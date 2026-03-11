@@ -1,5 +1,7 @@
 export type Project = {
-  id: number;
-  name: string;
+  title: string;
   description: string;
+  image: string;
+  liveUrl: string;
+  githubUrl: string;
 };
