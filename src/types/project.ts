@@ -5,4 +5,9 @@ export type Project = {
   image: string;
   liveUrl: string;
   githubUrl: string;
+  /** Case-study fields (optional): shown only when filled in. */
+  problem?: string;
+  solution?: string;
+  result?: string;
+  tech?: string[];
 };

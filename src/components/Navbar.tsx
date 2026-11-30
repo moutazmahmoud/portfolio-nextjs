@@ -3,26 +3,32 @@ import React from "react";
 
 const NavbarItems = [
   { name: "Home", href: "/" },
-  { name: "Experience", href: "/#experience" },
-  { name: "Skills", href: "/#skills" },
-  { name: "Projects", href: "/#projects" },
+  { name: "Work", href: "/#work" },
+  { name: "Services", href: "/#services" },
+  { name: "About", href: "/#about" },
   { name: "Contact", href: "/#contact" },
 ];
 
 const Navbar = () => {
   return (
-      <div className=" bg-[#1A0B2E] p-4 font-sans">
-        <div className="container flex mx-auto justify-between items-center">
-          <div className="font-bold">M M</div>
-          <div className="flex gap-4">
-            {NavbarItems.map((item) => (
-              <Link href={item.href} key={item.name}>
-                {item.name}
-              </Link>
-            ))}
-          </div>
+    <nav className="sticky top-0 z-10 bg-[#1A0B2E]/95 backdrop-blur p-4 font-sans">
+      <div className="container flex mx-auto justify-between items-center gap-4">
+        <Link href="/" className="font-bold shrink-0">
+          M M
+        </Link>
+        <div className="flex gap-4 md:gap-6 overflow-x-auto whitespace-nowrap text-sm md:text-base [scrollbar-width:none]">
+          {NavbarItems.map((item) => (
+            <Link
+              href={item.href}
+              key={item.name}
+              className="hover:text-[#9857D3] transition"
+            >
+              {item.name}
+            </Link>
+          ))}
         </div>
       </div>
+    </nav>
   );
 };
 

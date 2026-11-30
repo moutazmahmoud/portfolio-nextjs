@@ -311,7 +311,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { X } from "lucide-react";
 
 type WorkCardProps = {
   title: string;
@@ -426,26 +425,26 @@ export const WorkCard = (props: WorkCardProps) => {
           1) NORMAL STATIC CARD (NOT ANIMATED)
       ==================================================== */}
       <div
-        className="p-8 py-12 rounded-2xl border-t-2 border-[#693B93]"
+        className="p-6 py-10 md:p-8 md:py-12 rounded-2xl border-t-2 border-[#693B93]"
         ref={staticRef}
         style={{
           background:
             "linear-gradient(to right, #130428 7%, #251043 34%, #38126D 57%, #261045 85%, #190634 100%)",
         }}
       >
-        <div className="flex items-center gap-8">
-          <div className="relative w-[120px] h-[115px]">
+        <div className="flex items-center gap-4 md:gap-8">
+          <div className="relative shrink-0 w-[72px] h-[72px] md:w-[120px] md:h-[115px]">
             <Image
               src={props.icon}
               width={90}
               height={90}
               alt=""
-              className="object-contain ml-[20px]"
+              className="object-contain w-[60px] md:w-[90px] h-auto md:ml-[20px]"
             />
           </div>
 
           <div>
-            <h2 className="text-[26px]">{props.title}</h2>
+            <h2 className="text-xl md:text-[26px]">{props.title}</h2>
             <p className="text-[10px] mt-2 opacity-70">{props.description}</p>
             <button
               className="bg-[#2C1250] border-2 border-[#693B93] p-3 px-5 rounded-xl mt-3 text-[10px]"
@@ -496,24 +495,24 @@ export const WorkCard = (props: WorkCardProps) => {
           initial="closed"
           animate={isOpen ? "open" : "closed"}
         >
-          <div className="flex items-center gap-8">
+          <div className="flex items-center gap-4 md:gap-8">
             <motion.div
               layoutId={`icon-${props.title}`}
-              className="relative w-[120px] h-[115px]"
+              className="relative shrink-0 w-[72px] h-[72px] md:w-[120px] md:h-[115px]"
             >
               <Image
                 src={props.icon}
                 width={90}
                 height={90}
                 alt=""
-                className="object-contain ml-[20px]"
+                className="object-contain w-[60px] md:w-[90px] h-auto md:ml-[20px]"
               />
             </motion.div>
 
             <div>
               <motion.h2
                 layoutId={`title-${props.title}`}
-                className="text-[26px]"
+                className="text-xl md:text-[26px]"
               >
                 {props.title}
               </motion.h2>
