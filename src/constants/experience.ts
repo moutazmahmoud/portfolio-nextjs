@@ -1,4 +1,14 @@
+// Newest first.
 export const experiences = [
+  {
+    title: "Software Engineer",
+    // DRAFT(content): written by Claude, review
+    description:
+      "Own frontend work end to end in Elm, building reliable, type-safe UI with the design and backend teams, and refactoring for performance and maintainability.",
+    date: "2023 – Present", // DRAFT(content): written by Claude, review (confirm start year)
+    company: "Unlocal",
+    icon: "/unlocal.svg",
+  },
   {
     title: "Next.js Developer",
     // DRAFT(content): written by Claude, review
@@ -9,21 +19,12 @@ export const experiences = [
     icon: "/swyftbooking.svg",
   },
   {
-    title: "Frontend Developer",
+    title: "Freelance Frontend Developer",
     // DRAFT(content): written by Claude, review
     description:
-      "Developed product features in Elm, building reliable, type-safe UI and working closely with design and backend teams.",
-    date: "2023", // DRAFT(content): written by Claude, review (confirm date)
-    company: "Unlocal",
-    icon: "/unlocal.svg",
-  },
-  {
-    title: "Software Engineer",
-    // DRAFT(content): written by Claude, review
-    description:
-      "Own frontend work end to end in Elm, from new features to refactoring and performance, keeping a growing codebase clean and maintainable.",
-    date: "2022", // DRAFT(content): written by Claude, review (confirm date)
-    company: "Unlocal",
-    icon: "/unlocal.svg",
+      "Built responsive websites and React interfaces for clients worldwide, communicating directly with clients and delivering on deadlines.",
+    date: "2022",
+    company: "Upwork",
+    icon: "/upwork.svg",
   },
 ];
