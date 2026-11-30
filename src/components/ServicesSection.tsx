@@ -1,52 +1,42 @@
-import React from "react";
-import { LayoutTemplate, AppWindow, Gauge } from "lucide-react";
+import { AppWindow, Gauge, LayoutTemplate } from "lucide-react";
+import type { Dictionary } from "@/i18n/config";
+import Reveal from "./ui/Reveal";
+import Section from "./ui/Section";
 
 const services = [
-  {
-    title: "Landing pages & websites",
-    // DRAFT(content): written by Claude, review
-    description:
-      "Fast, mobile-first sites that turn visitors into enquiries, built with a business owner's eye for what customers need.",
-    Icon: LayoutTemplate,
-  },
-  {
-    title: "Web apps with React/Next.js",
-    // DRAFT(content): written by Claude, review
-    description:
-      "Dashboards, booking and ordering systems built to scale with your business.",
-    Icon: AppWindow,
-  },
-  {
-    title: "Performance & UI fixes",
-    // DRAFT(content): written by Claude, review
-    description:
-      "Speed up a slow site and polish its UI and accessibility, so visitors stay instead of bouncing.",
-    Icon: Gauge,
-  },
-];
+  { key: "landing", Icon: LayoutTemplate },
+  { key: "webapps", Icon: AppWindow },
+  { key: "performance", Icon: Gauge },
+] as const;
 
-const ServicesSection = () => {
+export default function ServicesSection({
+  dict,
+}: {
+  dict: Dictionary["services"];
+}) {
   return (
-    <section id="services" className="container mx-auto px-4 mt-24 md:mt-32 scroll-mt-20">
-      <h2 className="text-3xl md:text-[40px]">Services</h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10">
-        {services.map(({ title, description, Icon }) => (
-          <div
-            key={title}
-            className="p-8 rounded-2xl border-t-2 border-[#693B93]"
-            style={{
-              background:
-                "linear-gradient(to right, #130428 7%, #251043 34%, #38126D 57%, #261045 85%, #190634 100%)",
-            }}
-          >
-            <Icon size={32} className="text-[#9857D3]" />
-            <h3 className="text-xl md:text-[22px] mt-4">{title}</h3>
-            <p className="text-sm mt-2 opacity-70 plus-text">{description}</p>
-          </div>
+    <Section
+      id="services"
+      eyebrow={dict.eyebrow}
+      title={dict.title}
+      subtitle={dict.subtitle}
+      glow="end"
+    >
+      <div className="grid gap-5 md:grid-cols-3">
+        {services.map(({ key, Icon }, index) => (
+          <Reveal key={key} delay={index * 0.1} className="h-full">
+            <div className="glow-hover group h-full rounded-2xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm hover:-translate-y-1 hover:border-[#9857D3]/60 hover:bg-white/[0.06]">
+              <div className="grid h-12 w-12 place-items-center rounded-xl bg-[#7127BA]/25 text-[#c084fc] transition group-hover:bg-[#7127BA]/40">
+                <Icon size={24} />
+              </div>
+              <h3 className="mt-5 text-xl font-bold">{dict.items[key].title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/60">
+                {dict.items[key].description}
+              </p>
+            </div>
+          </Reveal>
         ))}
       </div>
-    </section>
+    </Section>
   );
-};
-
-export default ServicesSection;
+}

@@ -1,35 +1,76 @@
+"use client";
+
 import Link from "next/link";
-import React from "react";
+import { useEffect, useState } from "react";
+import type { Dictionary, Locale } from "@/i18n/config";
 
-const NavbarItems = [
-  { name: "Home", href: "/" },
-  { name: "Work", href: "/#work" },
-  { name: "Services", href: "/#services" },
-  { name: "About", href: "/#about" },
-  { name: "Contact", href: "/#contact" },
-];
+const sectionIds = ["home", "work", "services", "about", "contact"] as const;
 
-const Navbar = () => {
+type NavbarProps = { dict: Dictionary["nav"]; lang: Locale };
+
+export default function Navbar({ dict, lang }: NavbarProps) {
+  const [active, setActive] = useState<string>("home");
+  const otherLang: Locale = lang === "ar" ? "en" : "ar";
+
+  // Highlight the section currently in the middle of the screen.
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setActive(entry.target.id);
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" },
+    );
+    // "experience" sits between work and services; treat it as part of work.
+    const ids = [...sectionIds, "experience"];
+    ids.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+    return () => observer.disconnect();
+  }, []);
+
+  const current = active === "experience" ? "work" : active;
+
   return (
-    <nav className="sticky top-0 z-10 bg-[#1A0B2E]/95 backdrop-blur p-4 font-sans">
-      <div className="container flex mx-auto justify-between items-center gap-4">
-        <Link href="/" className="font-bold shrink-0">
-          M M
+    <nav className="sticky top-0 z-30 border-b border-white/5 bg-[#11071f]/70 backdrop-blur-xl">
+      <div className="container mx-auto flex items-center justify-between gap-3 px-5 py-3">
+        <Link
+          href={`/${lang}`}
+          className="shrink-0 font-display text-lg font-bold tracking-tight"
+        >
+          M<span className="text-[#9857D3]">.</span>M
         </Link>
-        <div className="flex gap-4 md:gap-6 overflow-x-auto whitespace-nowrap text-sm md:text-base [scrollbar-width:none]">
-          {NavbarItems.map((item) => (
-            <Link
-              href={item.href}
-              key={item.name}
-              className="hover:text-[#9857D3] transition"
-            >
-              {item.name}
-            </Link>
-          ))}
+
+        <div className="flex min-w-0 items-center gap-2">
+          <div className="flex items-center gap-1 overflow-x-auto whitespace-nowrap text-sm [scrollbar-width:none]">
+            {sectionIds.map((id) => (
+              <a
+                key={id}
+                href={`#${id}`}
+                className={`rounded-full px-3 py-1.5 transition ${
+                  id === "home" ? "hidden sm:inline-block" : ""
+                } ${
+                  current === id
+                    ? "bg-white/10 text-white"
+                    : "text-white/60 hover:text-white"
+                }`}
+              >
+                {dict[id]}
+              </a>
+            ))}
+          </div>
+          <Link
+            href={`/${otherLang}`}
+            aria-label={dict.switchAria}
+            hrefLang={otherLang}
+            className="shrink-0 rounded-full border border-[#693B93] px-3 py-1.5 text-sm font-semibold text-white/90 hover:border-[#9857D3] hover:bg-[#7127BA]/20 transition"
+          >
+            {dict.switchLabel}
+          </Link>
         </div>
       </div>
     </nav>
   );
-};
-
-export default Navbar;
+}

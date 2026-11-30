@@ -7,11 +7,11 @@ import {
 } from "@/constants/contact";
 
 const linkClass =
-  "text-gray-600 dark:text-gray-300 hover:text-purple-600 transition";
+  "grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-white/5 text-white/70 transition hover:-translate-y-0.5 hover:border-[#9857D3] hover:text-white";
 
 export default function SocialNav() {
   return (
-    <div className="flex items-center gap-6 justify-center mt-8">
+    <div className="flex items-center gap-3 justify-center mt-8">
       {/* WhatsApp (hidden until WHATSAPP_NUMBER is set) */}
       {WHATSAPP_URL && (
         <a
