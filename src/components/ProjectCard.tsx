@@ -23,6 +23,7 @@ export const ProjectCard: React.FC<{ project: Project }> = ({ project }) => {
           <a
             href={project.liveUrl}
             target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-2 bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition"
           >
             <Globe size={18} />
@@ -30,6 +31,7 @@ export const ProjectCard: React.FC<{ project: Project }> = ({ project }) => {
           <a
             href={project.githubUrl}
             target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-2 border border-gray-400 px-4 py-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition"
           >
             <Github size={18} />

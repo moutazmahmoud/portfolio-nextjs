@@ -308,16 +308,9 @@
 
 // expor"use client";
 
-import {
-  motion,
-  AnimatePresence,
-  delay,
-  scale,
-  mixVisibility,
-} from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { transform } from "next/dist/build/swc/generated-native";
 import { X } from "lucide-react";
 
 type WorkCardProps = {
@@ -385,7 +378,6 @@ export const WorkCard = (props: WorkCardProps) => {
   useEffect(() => {
     if (staticRef.current) {
       const r = staticRef.current.getBoundingClientRect();
-      console.log(r);
       setRect({
         x: r.x,
         y: r.y,
@@ -427,8 +419,6 @@ export const WorkCard = (props: WorkCardProps) => {
     }, 2000);
     setIsOpen(false);
   };
-
-  console.log(rect);
 
   return (
     <div className="relative">

@@ -5,8 +5,9 @@ export default function SocialNav() {
     <div className="flex items-center gap-6 justify-center mt-8">
       {/* GitHub */}
       <a
-        href="https://github.com/yourusername"
+        href="https://github.com/moutazmahmoud"
         target="_blank"
+        rel="noopener noreferrer"
         className="text-gray-600 dark:text-gray-300 hover:text-purple-600 transition"
       >
         <Github size={22} />
@@ -14,8 +15,9 @@ export default function SocialNav() {
 
       {/* LinkedIn */}
       <a
-        href="https://www.linkedin.com/in/yourusername"
+        href="https://www.linkedin.com/in/moutaz-mahmoud-7079101ba/"
         target="_blank"
+        rel="noopener noreferrer"
         className="text-gray-600 dark:text-gray-300 hover:text-purple-600 transition"
       >
         <Linkedin size={22} />
@@ -23,7 +25,7 @@ export default function SocialNav() {
 
       {/* Email */}
       <a
-        href="mailto:youremail@example.com"
+        href="mailto:moutaz.prof.egy@gmail.com"
         className="text-gray-600 dark:text-gray-300 hover:text-purple-600 transition"
       >
         <Mail size={22} />

@@ -19,7 +19,7 @@ const Hero = () => {
       <div className="flex items-center mt-7">
         <div>
           <Image
-            src="/me.png"
+            src="/Me.png"
             alt="Moutaz Mahmoud"
             priority
             width={250}

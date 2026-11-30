@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const SkillsSection = () => {
   return (
-    <div id="about" className="container mx-auto mt-40">
+    <div id="skills" className="container mx-auto mt-40">
       <div className="max-w-2xl mx-auto text-center text-[24px]">
         I&apos;m currently seeking to join a{" "}
         <span className="text-[#A362FF]">cross-functional</span> team

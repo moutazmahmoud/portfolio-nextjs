@@ -15,7 +15,8 @@ export const projects: Project[] = [
     title: "Doctor Appointment System",
     description:
       "A full-stack booking platform where patients can schedule, reschedule, or cancel doctor appointments, with a secure admin dashboard and role-based access.",
-    image: "/projects/doctor-app.png",
+    // TODO: replace placeholder with a real screenshot of the Doctor Appointment app
+    image: "/projects/placeholder.svg",
     liveUrl: "https://clinically.vercel.app",
     githubUrl: "https://github.com/moutazmahmoud/doctor-appointment-system",
   },
