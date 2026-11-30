@@ -7,6 +7,8 @@ import ServicesSection from "@/components/ServicesSection";
 import AboutSection from "@/components/AboutSection";
 import ContactSection from "@/components/ContactSection";
 import { getDictionary, isLocale } from "@/i18n/config";
+import { SITE_URL } from "@/constants/site";
+import { GITHUB_URL, LINKEDIN_URL } from "@/constants/contact";
 
 export default async function Home({
   params,
@@ -17,8 +19,21 @@ export default async function Home({
   if (!isLocale(lang)) notFound();
   const dict = getDictionary(lang);
 
+  const personJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: dict.meta.siteName,
+    jobTitle: lang === "ar" ? "مطوّر واجهات أمامية" : "Frontend Developer",
+    url: `${SITE_URL}/${lang}`,
+    sameAs: [GITHUB_URL, LINKEDIN_URL],
+  };
+
   return (
     <div className="relative overflow-x-clip">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+      />
       <div aria-hidden className="bg-grid pointer-events-none absolute inset-x-0 top-0 h-[900px]" />
       <Navbar dict={dict.nav} lang={lang} />
       <main>

@@ -8,6 +8,7 @@ import {
 import "../globals.css";
 import Providers from "@/components/Providers";
 import { getDictionary, isLocale, locales } from "@/i18n/config";
+import { SITE_URL } from "@/constants/site";
 
 const plexArabic = IBM_Plex_Sans_Arabic({
   subsets: ["arabic", "latin"],
@@ -45,9 +46,27 @@ export async function generateMetadata({
   if (!isLocale(lang)) return {};
   const dict = getDictionary(lang);
   return {
+    metadataBase: new URL(SITE_URL),
     title: dict.meta.title,
     description: dict.meta.description,
-    alternates: { languages: { ar: "/ar", en: "/en" } },
+    alternates: {
+      canonical: `/${lang}`,
+      languages: { ar: "/ar", en: "/en", "x-default": "/ar" },
+    },
+    openGraph: {
+      type: "website",
+      url: `/${lang}`,
+      siteName: dict.meta.siteName,
+      title: dict.meta.title,
+      description: dict.meta.description,
+      locale: lang === "ar" ? "ar_EG" : "en_US",
+      alternateLocale: lang === "ar" ? ["en_US"] : ["ar_EG"],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: dict.meta.title,
+      description: dict.meta.description,
+    },
   };
 }
 

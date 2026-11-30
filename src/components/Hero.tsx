@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { ArrowDown, MessageCircle } from "lucide-react";
+import { ArrowDown, Download, MessageCircle } from "lucide-react";
+import { CV_URL, HAS_CV } from "@/constants/site";
 import { WHATSAPP_URL } from "@/constants/contact";
 import type { Dictionary } from "@/i18n/config";
 import Reveal from "./ui/Reveal";
@@ -81,6 +82,16 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
                 {dict.seeWork}
                 <ArrowDown size={16} />
               </a>
+              {HAS_CV && (
+                <a
+                  href={CV_URL}
+                  download
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-6 py-3.5 font-semibold text-white/90 transition hover:border-[#9857D3] hover:bg-white/5"
+                >
+                  <Download size={16} />
+                  {dict.cv}
+                </a>
+              )}
             </div>
           </Reveal>
         </div>

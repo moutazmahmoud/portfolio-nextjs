@@ -1,4 +1,5 @@
-import { Mail, MessageCircle } from "lucide-react";
+import { Download, Mail, MessageCircle } from "lucide-react";
+import { CV_URL, HAS_CV } from "@/constants/site";
 import { EMAIL, WHATSAPP_URL } from "@/constants/contact";
 import type { Dictionary } from "@/i18n/config";
 import SocialNav from "./SocialNav";
@@ -43,6 +44,16 @@ export default function ContactSection({ dict }: { dict: Dictionary["contact"] }
                   <Mail size={18} />
                   {dict.email}
                 </a>
+                {HAS_CV && (
+                  <a
+                    href={CV_URL}
+                    download
+                    className="inline-flex items-center gap-2 rounded-xl border border-white/20 px-6 py-3.5 font-semibold text-white/90 transition hover:border-[#c084fc] hover:bg-white/5"
+                  >
+                    <Download size={18} />
+                    {dict.cv}
+                  </a>
+                )}
               </div>
 
               <SocialNav />

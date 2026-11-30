@@ -1,5 +1,6 @@
 const en = {
   meta: {
+    siteName: "Moutaz Mahmoud",
     title: "Moutaz Mahmoud | Frontend Developer",
     description:
       "Frontend Developer building fast, polished web apps with React & Next.js.",
@@ -24,6 +25,7 @@ const en = {
       "I optimize every pixel for peak performance, because if the interface doesn't impress you, what else will?",
     currently: "Currently a Software Engineer at",
     whatsapp: "Chat on WhatsApp",
+    cv: "Download CV",
     seeWork: "See my work",
   },
   work: {
@@ -146,6 +148,7 @@ const en = {
     title: "Let's build something",
     text: "I'm currently looking to join a cross-functional team that values improving people's lives through accessible design. Or have a project in mind? Let's connect.",
     whatsapp: "Chat on WhatsApp",
+    cv: "Download CV",
     email: "Send an email",
     footer: "Designed & built by Moutaz Mahmoud",
   },
