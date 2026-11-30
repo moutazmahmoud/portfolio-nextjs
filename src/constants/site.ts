@@ -1,6 +1,6 @@
-// TODO: update to the real domain after deploying (or set NEXT_PUBLIC_SITE_URL in Vercel).
+﻿// Production domain on Vercel. Override with NEXT_PUBLIC_SITE_URL if a custom domain is added.
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://moutaz.vercel.app"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://portfolio-nextjs-ebon-ten.vercel.app"
 ).replace(/\/$/, "");
 
 // CV download. Put the PDF at public/cv/Moutaz-Mahmoud-CV.pdf, then set HAS_CV to true.
