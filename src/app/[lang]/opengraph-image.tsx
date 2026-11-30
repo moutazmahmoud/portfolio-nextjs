@@ -1,4 +1,6 @@
 import { ImageResponse } from "next/og";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { locales } from "@/i18n/config";
 
 export const size = { width: 1200, height: 630 };
@@ -49,6 +51,11 @@ export default async function OpengraphImage({
     },
   ];
 
+  // Satori can't decode WebP, so the OG card uses a PNG copy of the avatar.
+  const avatar = `data:image/png;base64,${(
+    await readFile(path.join(process.cwd(), "public", "avatar-og.png"))
+  ).toString("base64")}`;
+
   return new ImageResponse(
     (
       <div
@@ -56,10 +63,10 @@ export default async function OpengraphImage({
           width: "100%",
           height: "100%",
           display: "flex",
-          flexDirection: "column",
-          justifyContent: "center",
-          alignItems: isAr ? "flex-end" : "flex-start",
-          padding: "0 96px",
+          flexDirection: isAr ? "row-reverse" : "row",
+          alignItems: "center",
+          justifyContent: "space-between",
+          padding: "0 72px",
           background: "#11071f",
           backgroundImage:
             "radial-gradient(circle at 80% 20%, rgba(152,87,211,0.55), transparent 45%), radial-gradient(circle at 10% 90%, rgba(113,39,186,0.45), transparent 45%)",
@@ -70,6 +77,13 @@ export default async function OpengraphImage({
         <div
           style={{
             display: "flex",
+            flexDirection: "column",
+            alignItems: isAr ? "flex-end" : "flex-start",
+          }}
+        >
+        <div
+          style={{
+            display: "flex",
             fontSize: 30,
             color: "#c084fc",
             marginBottom: 12,
@@ -77,10 +91,10 @@ export default async function OpengraphImage({
         >
           M.M
         </div>
-        <div style={{ display: "flex", fontSize: 96, fontWeight: 700, lineHeight: 1.1 }}>
+        <div style={{ display: "flex", fontSize: 76, fontWeight: 700, lineHeight: 1.1 }}>
           {t.name}
         </div>
-        <div style={{ display: "flex", fontSize: 52, color: "#d8b4fe", marginTop: 16 }}>
+        <div style={{ display: "flex", fontSize: 44, color: "#d8b4fe", marginTop: 14 }}>
           {t.title}
         </div>
         <div
@@ -96,6 +110,23 @@ export default async function OpengraphImage({
           }}
         >
           {stack}
+        </div>
+        </div>
+        <div
+          style={{
+            display: "flex",
+            flexShrink: 0,
+            width: 300,
+            height: 300,
+            borderRadius: 999,
+            padding: 10,
+            border: "3px solid rgba(192,132,252,0.75)",
+            boxShadow: "0 0 80px rgba(192,132,252,0.55)",
+            background: "radial-gradient(circle at 50% 35%, #3b1670 0%, #1f0b3d 60%, #11071f 100%)",
+          }}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={avatar} width={274} height={274} style={{ borderRadius: 999 }} alt="" />
         </div>
       </div>
     ),
