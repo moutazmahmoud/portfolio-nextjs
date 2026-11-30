@@ -15,14 +15,18 @@ const ar: Dictionary = {
     contact: "تواصل",
     switchLabel: "EN",
     switchAria: "Switch to English",
+    logoLabel: "معتز محمود، الرئيسية",
   },
   hero: {
     available: "متاح لمشاريع جديدة",
     greeting: "أهلًا! أنا",
     name: "معتز محمود",
-    titleBefore: "مطوّر واجهات أمامية أبني ",
-    titleHighlight: "تطبيقات ويب سريعة ومتقنة",
-    titleAfter: " باستخدام React و Next.js",
+    role: "مطوّر واجهات أمامية",
+    titlePrefix: "أبني",
+    words: ["مواقع", "صفحات هبوط", "أنظمة ويب"],
+    titleSuffix: "سريعة ومتقنة",
+    portraitHint: "مرّر أو اضغط عليّ",
+    wave: "👋 أهلًا!",
     subtitle:
       "أهتم بكل بكسل حتى يعمل الموقع بأعلى أداء، فالواجهة هي أول ما يراه عميلك، وهي التي تصنع الانطباع.",
     currently: "أعمل حاليًا مهندس برمجيات في",
@@ -129,6 +133,11 @@ const ar: Dictionary = {
           "أسرّع موقعك البطيء وأحسّن واجهته وسهولة استخدامه، حتى يبقى الزوّار بدل أن يغادروا.",
       },
     },
+  },
+  servicesCta: {
+    title: "عندك مشروع في بالك؟",
+    text: "احكِ لي ما تحتاجه وسأرد عليك بخطة واضحة.",
+    button: "لنتحدث",
   },
   about: {
     eyebrow: "عنّي",

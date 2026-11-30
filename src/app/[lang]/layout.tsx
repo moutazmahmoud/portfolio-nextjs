@@ -4,6 +4,7 @@ import {
   IBM_Plex_Sans_Arabic,
   Readex_Pro,
   Plus_Jakarta_Sans,
+  JetBrains_Mono,
 } from "next/font/google";
 import "../globals.css";
 import Providers from "@/components/Providers";
@@ -28,6 +29,13 @@ const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
   variable: "--font-plus-jakarta",
+  display: "swap",
+});
+
+const jetbrains = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-jetbrains",
   display: "swap",
 });
 
@@ -84,10 +92,11 @@ export default async function RootLayout({
     <html
       lang={lang}
       dir={lang === "ar" ? "rtl" : "ltr"}
-      className={`${plexArabic.variable} ${readex.variable} ${plusJakarta.variable}`}
+      className={`${plexArabic.variable} ${readex.variable} ${plusJakarta.variable} ${jetbrains.variable}`}
     >
       <body>
         <Providers>{children}</Providers>
+        <div aria-hidden className="noise-overlay" />
       </body>
     </html>
   );

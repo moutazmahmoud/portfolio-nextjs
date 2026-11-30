@@ -1,8 +1,9 @@
-import Image from "next/image";
 import { ArrowUpRight, Github } from "lucide-react";
 import type { ProjectMeta } from "@/constants/projects";
 import type { Dictionary } from "@/i18n/config";
 import Reveal from "./ui/Reveal";
+import ScrollShot from "./ui/ScrollShot";
+import TiltCard from "./ui/TiltCard";
 
 type WorkDict = Dictionary["work"];
 
@@ -22,25 +23,21 @@ export const ProjectCard = ({ project, text, labels, reverse }: ProjectCardProps
 
   return (
     <Reveal>
-      <article className="group glow-hover rounded-3xl border border-white/10 bg-white/[0.03] p-5 md:p-8 backdrop-blur-sm hover:-translate-y-1 hover:border-[#9857D3]/50">
+      <TiltCard>
+      <article className="group glow-hover rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-white/[0.015] p-5 md:p-8 backdrop-blur-sm hover:border-[#9857D3]/50">
         <div className="grid items-center gap-8 md:grid-cols-2 md:gap-12">
           {/* Framed screenshot */}
           <div className={reverse ? "md:order-last" : ""}>
             <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#38126D]/60 via-[#1A0B2E] to-[#251043]/60 p-2 md:p-3 shadow-2xl shadow-black/40">
-              <div className="mb-2 flex gap-1.5 px-1" aria-hidden>
-                <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-                <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-                <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
+              <div className="mb-2 flex items-center gap-1.5 px-1" aria-hidden dir="ltr">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]/80" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]/80" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]/80" />
+                <span className="ms-3 h-5 flex-1 truncate rounded-md bg-white/5 px-2 font-mono text-[10px] leading-5 text-white/40">
+                  {project.liveUrl.replace("https://", "")}
+                </span>
               </div>
-              <div className="relative aspect-video overflow-hidden rounded-xl bg-[#0d0618]">
-                <Image
-                  src={project.image}
-                  alt={text.title}
-                  fill
-                  sizes="(min-width: 768px) 45vw, 100vw"
-                  className="object-contain transition duration-500 group-hover:scale-[1.03]"
-                />
-              </div>
+              <ScrollShot src={project.image} alt={text.title} />
             </div>
           </div>
 
@@ -109,6 +106,7 @@ export const ProjectCard = ({ project, text, labels, reverse }: ProjectCardProps
           </dl>
         )}
       </article>
+      </TiltCard>
     </Reveal>
   );
 };

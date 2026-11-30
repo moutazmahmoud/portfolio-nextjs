@@ -16,6 +16,7 @@ export default function ExperienceSection({
       title={dict.title}
       subtitle={dict.subtitle}
       glow="start"
+      variant="panel"
     >
       <ol className="relative ms-3 max-w-3xl border-s border-[#693B93]/60">
         {experiences.map(({ key, icon }, index) => {

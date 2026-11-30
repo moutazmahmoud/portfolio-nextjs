@@ -34,13 +34,12 @@ export default async function Home({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
       />
-      <div aria-hidden className="bg-grid pointer-events-none absolute inset-x-0 top-0 h-[900px]" />
       <Navbar dict={dict.nav} lang={lang} />
       <main>
         <Hero dict={dict.hero} />
         <ProjectsSection dict={dict.work} />
         <ExperienceSection dict={dict.experience} />
-        <ServicesSection dict={dict.services} />
+        <ServicesSection dict={dict.services} cta={dict.servicesCta} />
         <AboutSection dict={dict.about} />
         <ContactSection dict={dict.contact} />
       </main>

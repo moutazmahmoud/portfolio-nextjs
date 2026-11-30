@@ -13,14 +13,18 @@ const en = {
     contact: "Contact",
     switchLabel: "عربي",
     switchAria: "Switch to Arabic",
+    logoLabel: "Moutaz Mahmoud, home",
   },
   hero: {
     available: "Available for work",
     greeting: "Hello! I'm",
     name: "Moutaz Mahmoud",
-    titleBefore: "Frontend Developer building ",
-    titleHighlight: "fast, polished web apps",
-    titleAfter: " with React & Next.js",
+    role: "Frontend Developer",
+    titlePrefix: "I build",
+    words: ["websites", "landing pages", "web apps"],
+    titleSuffix: "that are fast and polished",
+    portraitHint: "hover or tap me",
+    wave: "👋 Hi!",
     subtitle:
       "I optimize every pixel for peak performance, because if the interface doesn't impress you, what else will?",
     currently: "Currently a Software Engineer at",
@@ -127,6 +131,11 @@ const en = {
           "Speed up a slow site and polish its UI and accessibility, so visitors stay instead of bouncing.",
       },
     },
+  },
+  servicesCta: {
+    title: "Have a project in mind?",
+    text: "Tell me what you need and I'll reply with a plan.",
+    button: "Let's talk",
   },
   about: {
     eyebrow: "About me",

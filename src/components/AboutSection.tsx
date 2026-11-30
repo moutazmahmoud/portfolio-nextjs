@@ -16,7 +16,8 @@ export default function AboutSection({ dict }: { dict: Dictionary["about"] }) {
       eyebrow={dict.eyebrow}
       title={dict.title}
       subtitle={dict.subtitle}
-      glow="start"
+      glow="end"
+      variant="dots"
     >
       <div className="grid gap-10 lg:grid-cols-5 lg:gap-14">
         <div className="space-y-5 text-base md:text-lg leading-relaxed text-white/70 lg:col-span-3">
