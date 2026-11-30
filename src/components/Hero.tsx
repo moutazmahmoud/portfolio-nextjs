@@ -97,7 +97,7 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
           </Reveal>
         </div>
 
-        {/* Portrait with laptop reveal */}
+        {/* Portrait: code-editor window with duotone scan reveal */}
         <Reveal onMount delay={0.15} className="order-first md:order-last">
           <HeroPortrait alt={dict.name} hint={dict.portraitHint} wave={dict.wave} />
         </Reveal>
