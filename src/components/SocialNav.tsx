@@ -7,7 +7,7 @@ import {
 } from "@/constants/contact";
 
 const linkClass =
-  "grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-white/5 text-white/70 transition hover:-translate-y-0.5 hover:border-[#9857D3] hover:text-white";
+  "grid h-11 w-11 place-items-center rounded-full border border-line text-ink-2 transition-colors hover:border-accent hover:text-accent";
 
 export default function SocialNav() {
   return (
@@ -21,7 +21,7 @@ export default function SocialNav() {
           aria-label="WhatsApp"
           className={linkClass}
         >
-          <MessageCircle size={22} />
+          <MessageCircle size={20} strokeWidth={1.6} />
         </a>
       )}
 
@@ -33,7 +33,7 @@ export default function SocialNav() {
         aria-label="GitHub"
         className={linkClass}
       >
-        <Github size={22} />
+        <Github size={20} strokeWidth={1.6} />
       </a>
 
       {/* LinkedIn */}
@@ -44,12 +44,12 @@ export default function SocialNav() {
         aria-label="LinkedIn"
         className={linkClass}
       >
-        <Linkedin size={22} />
+        <Linkedin size={20} strokeWidth={1.6} />
       </a>
 
       {/* Email */}
       <a href={`mailto:${EMAIL}`} aria-label="Email" className={linkClass}>
-        <Mail size={22} />
+        <Mail size={20} strokeWidth={1.6} />
       </a>
     </div>
   );

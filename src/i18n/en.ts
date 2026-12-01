@@ -16,33 +16,77 @@ const en = {
     logoLabel: "Moutaz Mahmoud, home",
   },
   hero: {
-    available: "Available for work",
-    greeting: "Hi, I'm",
+    available: "Available for new projects",
     name: "Moutaz Mahmoud",
-    role: "Independent Systems & Web Developer",
-    titlePrefix: "I build",
-    words: ["systems", "websites", "dashboards"],
-    titleSuffix: "that make your business better",
-    portraitHint: "hover or tap me",
-    wave: "👋 Hi!",
+    role: "Independent systems & web developer",
+    title: "I build the systems and websites that make your business better",
     subtitle:
       "I work independently from idea to launch: I learn how your business runs, then build the system or website that saves you time and brings in more customers.",
     whatsapp: "Chat on WhatsApp",
     cv: "Download CV",
-    seeWork: "See my work",
+    seeWork: "My work",
+    slider: {
+      label: "Compare a business before and after a proper system",
+      hint: "Drag to compare",
+      before: "Before",
+      after: "After",
+      sheet: "orders_FINAL_v3.xlsx",
+      notes: ["Call the supplier!", "Invoice 112 ??", "Deliver Thursday?"],
+      chats: ["Has the order arrived?", "Where's the invoice?"],
+      dashboard: "Dashboard",
+      today: "Today",
+      kpis: [
+        { label: "Orders today", value: "48" },
+        { label: "Sales", value: "12,400" },
+        { label: "Overdue", value: "0" },
+      ],
+      rows: [
+        { name: "Order #1042", status: "Delivered" },
+        { name: "Order #1043", status: "In progress" },
+        { name: "Order #1044", status: "New" },
+      ],
+      chart: "Sales this week",
+    },
   },
   work: {
     eyebrow: "Selected work",
-    title: "Projects that solve real problems",
+    title: "Before and after: projects that solve real problems",
     // DRAFT(content): written by Claude, review
-    subtitle: "A few systems I've designed and built myself, from idea to launch.",
-    featured: "Featured project",
+    subtitle: "Each project starts with a problem in how a business works, and ends with a clearer, faster way of working.",
+    concept: "Concept case study",
+    more: "More projects",
+    before: "Before",
+    after: "After",
     problem: "Problem",
     solution: "Solution",
     result: "Result",
     live: "Live site",
     code: "Code",
     items: {
+      // DRAFT(content): written by Claude, needs the owner's real details and screenshots
+      accounting: {
+        title: "Accounting system",
+        description:
+          "An accounting system that keeps invoices, expenses and customers in one place, instead of notebooks and scattered Excel files.",
+        problem:
+          "Invoices and expenses were spread across notebooks and Excel files, so time went on searching and nobody knew the real financial picture.",
+        solution:
+          "One system to record invoices, expenses and payments, with ready-made reports and a dashboard showing the numbers that matter.",
+        result:
+          "The owner sees where the business stands at a glance, and issues invoices and tracks what's owed without digging through files.",
+      },
+      // DRAFT(content): concept case study, no real client
+      realestate: {
+        title: "Real-estate developer website",
+        description:
+          "A concept rebuild of a real-estate developer's website, so visitors find the right project and unit and reach the sales team easily.",
+        problem:
+          "A slow site on mobile, project and unit details buried in PDF brochures, and no clear way to ask for a call.",
+        solution:
+          "A fast page for each project, unit search by size and price, and a WhatsApp button and contact form on every page that go straight to sales.",
+        result:
+          "Expected outcome: visitors reach what they're looking for in fewer steps, and the sales team gets more, clearer enquiries.",
+      },
       cafe: {
         title: "Café Ordering App",
         description:

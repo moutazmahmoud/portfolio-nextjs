@@ -31,14 +31,14 @@ export default async function Home({
   };
 
   return (
-    <div className="relative overflow-x-clip">
+    <div className="overflow-x-clip">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
       />
-      <Navbar dict={dict.nav} lang={lang} />
+      <Navbar dict={dict.nav} lang={lang} brand={dict.meta.siteName} />
       <main>
-        <Hero dict={dict.hero} />
+        <Hero dict={dict.hero} rtl={lang === "ar"} />
         <ProjectsSection dict={dict.work} />
         <ExperienceSection dict={dict.experience} />
         <ServicesSection dict={dict.services} cta={dict.servicesCta} />

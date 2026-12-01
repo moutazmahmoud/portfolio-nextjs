@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import {
-  IBM_Plex_Sans_Arabic,
-  Readex_Pro,
-  Plus_Jakarta_Sans,
-  JetBrains_Mono,
-} from "next/font/google";
+import { IBM_Plex_Sans_Arabic, Noto_Naskh_Arabic, Instrument_Serif, Inter } from "next/font/google";
 import "../globals.css";
-import Providers from "@/components/Providers";
 import { getDictionary, isLocale, locales } from "@/i18n/config";
 import { SITE_URL } from "@/constants/site";
 
@@ -18,24 +12,23 @@ const plexArabic = IBM_Plex_Sans_Arabic({
   display: "swap",
 });
 
-const readex = Readex_Pro({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-readex",
+const naskh = Noto_Naskh_Arabic({
+  subsets: ["arabic"],
+  weight: ["500", "700"],
+  variable: "--font-naskh",
   display: "swap",
 });
 
-const plusJakarta = Plus_Jakarta_Sans({
+const instrument = Instrument_Serif({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-plus-jakarta",
+  weight: "400",
+  variable: "--font-instrument",
   display: "swap",
 });
 
-const jetbrains = JetBrains_Mono({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  variable: "--font-jetbrains",
+  variable: "--font-inter",
   display: "swap",
 });
 
@@ -92,11 +85,10 @@ export default async function RootLayout({
     <html
       lang={lang}
       dir={lang === "ar" ? "rtl" : "ltr"}
-      className={`${plexArabic.variable} ${readex.variable} ${plusJakarta.variable} ${jetbrains.variable}`}
+      className={`${plexArabic.variable} ${naskh.variable} ${instrument.variable} ${inter.variable}`}
     >
-      <body>
-        <Providers>{children}</Providers>
-        <div aria-hidden className="noise-overlay" />
+      <body className="bg-paper text-ink">
+        {children}
       </body>
     </html>
   );
