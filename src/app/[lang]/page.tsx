@@ -23,7 +23,7 @@ export default async function Home({
     "@context": "https://schema.org",
     "@type": "Person",
     name: dict.meta.siteName,
-    jobTitle: lang === "ar" ? "مطوّر واجهات أمامية" : "Frontend Developer",
+    jobTitle: lang === "ar" ? "مطوّر أنظمة ومواقع مستقل" : "Independent Systems & Web Developer",
     url: `${SITE_URL}/${lang}`,
     sameAs: [GITHUB_URL, LINKEDIN_URL],
   };

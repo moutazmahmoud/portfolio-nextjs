@@ -183,11 +183,11 @@ export default function HeroPortrait({
                     <span className="text-white/50">,</span>
                   </span>
                   <span className="block">
-                    <span className="text-white/70">{"  "}stack</span>
+                    <span className="text-white/70">{"  "}builds</span>
                     <span className="text-white/50">: [</span>
-                    <span className="text-[#fbbf24]">&quot;React&quot;</span>
+                    <span className="text-[#fbbf24]">&quot;systems&quot;</span>
                     <span className="text-white/50">, </span>
-                    <span className="text-[#fbbf24]">&quot;Next.js&quot;</span>
+                    <span className="text-[#fbbf24]">&quot;websites&quot;</span>
                     <span className="text-white/50">] {"}"};</span>
                   </span>
                 </span>

@@ -1,9 +1,9 @@
 const en = {
   meta: {
     siteName: "Moutaz Mahmoud",
-    title: "Moutaz Mahmoud | Frontend Developer",
+    title: "Moutaz Mahmoud | Independent Systems & Web Developer",
     description:
-      "Frontend Developer building fast, polished web apps with React & Next.js.",
+      "Independent developer who builds systems and websites end to end, so your business runs smoother, saves time and wins more customers.",
   },
   nav: {
     home: "Home",
@@ -17,17 +17,17 @@ const en = {
   },
   hero: {
     available: "Available for work",
-    greeting: "Hello! I'm",
+    greeting: "Hi, I'm",
     name: "Moutaz Mahmoud",
-    role: "Frontend Developer",
+    role: "Independent Systems & Web Developer",
     titlePrefix: "I build",
-    words: ["websites", "landing pages", "web apps"],
-    titleSuffix: "that are fast and polished",
+    words: ["systems", "websites", "dashboards"],
+    titleSuffix: "that make your business better",
     portraitHint: "hover or tap me",
     wave: "👋 Hi!",
     subtitle:
-      "I optimize every pixel for peak performance, because if the interface doesn't impress you, what else will?",
-    currently: "Currently a Software Engineer at",
+      "I work independently from idea to launch: I learn how your business runs, then build the system or website that saves you time and brings in more customers.",
+    currently: "Also a Software Engineer at",
     whatsapp: "Chat on WhatsApp",
     cv: "Download CV",
     seeWork: "See my work",
@@ -36,7 +36,7 @@ const en = {
     eyebrow: "Selected work",
     title: "Projects that solve real problems",
     // DRAFT(content): written by Claude, review
-    subtitle: "A few things I've designed and built from idea to launch.",
+    subtitle: "A few systems I've designed and built myself, from idea to launch.",
     featured: "Featured project",
     problem: "Problem",
     solution: "Solution",
@@ -97,7 +97,7 @@ const en = {
           "Built and maintained booking flows and responsive pages in Next.js and React, turning designs into fast, accessible interfaces.",
       },
       upwork: {
-        role: "Freelance Frontend Developer",
+        role: "Freelance Web Developer",
         company: "Upwork",
         date: "2022",
         // DRAFT(content): written by Claude, review
@@ -108,27 +108,27 @@ const en = {
   },
   services: {
     eyebrow: "Services",
-    title: "How I can help",
+    title: "How I make your business better",
     // DRAFT(content): written by Claude, review
-    subtitle: "Clear scope, clean code, and a site your customers enjoy using.",
+    subtitle: "Clear scope, careful execution, and results you can see in your business.",
     items: {
       landing: {
         title: "Landing pages & websites",
         // DRAFT(content): written by Claude, review
         description:
-          "Fast, mobile-first sites that turn visitors into enquiries, built with a business owner's eye for what customers need.",
+          "Fast, mobile-first sites that present your business clearly and turn visitors into customers.",
       },
       webapps: {
-        title: "Web apps with React/Next.js",
+        title: "Business systems & dashboards",
         // DRAFT(content): written by Claude, review
         description:
-          "Dashboards, booking and ordering systems built to scale with your business.",
+          "Booking, ordering and management systems that organise your work, save your team time and grow with you.",
       },
       performance: {
-        title: "Performance & UI fixes",
+        title: "Improve what you already have",
         // DRAFT(content): written by Claude, review
         description:
-          "Speed up a slow site and polish its UI and accessibility, so visitors stay instead of bouncing.",
+          "Speed up your existing site or system and make it easier to use, so customers stay instead of leaving.",
       },
     },
   },
@@ -139,23 +139,26 @@ const en = {
   },
   about: {
     eyebrow: "About me",
-    title: "Developer with a business owner's mindset",
-    subtitle: "I'm a Software Engineer, currently at Unlocal.",
+    title: "An independent developer who cares about your results",
+    subtitle: "I work with clients independently, and I'm also a Software Engineer at Unlocal.",
     paragraphs: [
-      "I'm a self-taught Frontend Developer with 3+ years of experience crafting modern web interfaces using React, Next.js, TypeScript, and Tailwind CSS.",
-      "I enjoy transforming UI concepts into production-ready experiences, optimising performance, accessibility, and code quality along the way.",
-      "Recently, I've also expanded into full-stack development using Node.js, Express, and MongoDB, especially while building real-world apps like my café ordering system. I'm currently open to joining a team that values clean UI, thoughtful UX, and scalable engineering.",
+      // DRAFT(content): written by Claude, review
+      "I'm a self-taught developer with 3+ years of experience building websites and systems with React, Next.js, TypeScript and Node.js.",
+      // DRAFT(content): written by Claude, review
+      "I handle the whole project myself: I understand what you need, design the solution, build it, launch it and support it afterwards. One person accountable for the result, with nothing lost between middlemen or teams.",
+      // DRAFT(content): written by Claude, review
+      "I've built real systems like a café ordering app and a doctor appointment platform, and I always care about speed, ease of use and code quality, because those details are what your customers feel.",
     ],
     // DRAFT(content): written by Claude, review
     callout:
-      "I completed the 12-month ALX Software Engineering programme, and running my own business means I understand what owners need from a website: something that is fast, clear and brings in customers.",
+      "I completed the 12-month ALX Software Engineering programme. Every project starts with one question: how will this project make your business better?",
     skillsTitle: "Skills",
-    groups: { frontend: "Frontend", backend: "Backend", mobile: "Mobile" },
+    groups: { frontend: "Frontend", backend: "Backend & databases", mobile: "Mobile" },
   },
   contact: {
     eyebrow: "Contact",
-    title: "Let's build something",
-    text: "I'm currently looking to join a cross-functional team that values improving people's lives through accessible design. Or have a project in mind? Let's connect.",
+    title: "Let's make your business better",
+    text: "Need a system that organises your work, or a website that brings in more customers? Tell me what you need and I'll get back to you with a clear plan.",
     whatsapp: "Chat on WhatsApp",
     cv: "Download CV",
     email: "Send an email",

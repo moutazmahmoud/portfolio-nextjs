@@ -5,15 +5,15 @@ import { locales } from "@/i18n/config";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Moutaz Mahmoud | Frontend Developer";
+export const alt = "Moutaz Mahmoud | Independent Systems & Web Developer";
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
 const copy = {
-  en: { name: "Moutaz Mahmoud", title: "Frontend Developer" },
-  ar: { name: "معتز محمود", title: "مطوّر واجهات أمامية" },
+  en: { name: "Moutaz Mahmoud", title: "Independent Systems & Web Developer", stack: "Systems • Websites • Dashboards" },
+  ar: { name: "معتز محمود", title: "مطوّر أنظمة ومواقع مستقل", stack: "أنظمة • مواقع • لوحات تحكم" },
 } as const;
 
 // Fetch a TTF subset from Google Fonts containing only the characters we draw.
@@ -33,7 +33,7 @@ export default async function OpengraphImage({
   const { lang } = await params;
   const isAr = lang === "ar";
   const t = isAr ? copy.ar : copy.en;
-  const stack = "React • Next.js • TypeScript";
+  const stack = t.stack;
   const text = `${t.name}${t.title}${stack}`;
 
   const fonts = [
@@ -94,7 +94,7 @@ export default async function OpengraphImage({
         <div style={{ display: "flex", fontSize: 76, fontWeight: 700, lineHeight: 1.1 }}>
           {t.name}
         </div>
-        <div style={{ display: "flex", fontSize: 44, color: "#d8b4fe", marginTop: 14 }}>
+        <div style={{ display: "flex", fontSize: 36, color: "#d8b4fe", marginTop: 14 }}>
           {t.title}
         </div>
         <div
