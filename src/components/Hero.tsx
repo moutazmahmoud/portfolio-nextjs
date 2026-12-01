@@ -50,17 +50,6 @@ export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
             <p className="mx-auto mt-6 max-w-xl text-base text-white/60 md:mx-0 md:text-lg">
               {dict.subtitle}
             </p>
-            <p className="mt-3 text-sm text-white/45">
-              {dict.currently}{" "}
-              <a
-                href="https://unlocal.co/home"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#c084fc] hover:underline"
-              >
-                Unlocal
-              </a>
-            </p>
           </Reveal>
 
           <Reveal onMount delay={0.4}>

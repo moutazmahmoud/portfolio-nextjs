@@ -4,6 +4,8 @@ import Hero from "@/components/Hero";
 import ProjectsSection from "@/components/ProjectsSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import ServicesSection from "@/components/ServicesSection";
+import ProcessSection from "@/components/ProcessSection";
+import AfterLaunchSection from "@/components/AfterLaunchSection";
 import AboutSection from "@/components/AboutSection";
 import ContactSection from "@/components/ContactSection";
 import { getDictionary, isLocale } from "@/i18n/config";
@@ -40,6 +42,8 @@ export default async function Home({
         <ProjectsSection dict={dict.work} />
         <ExperienceSection dict={dict.experience} />
         <ServicesSection dict={dict.services} cta={dict.servicesCta} />
+        <ProcessSection dict={dict.process} />
+        <AfterLaunchSection dict={dict.afterLaunch} />
         <AboutSection dict={dict.about} />
         <ContactSection dict={dict.contact} />
       </main>

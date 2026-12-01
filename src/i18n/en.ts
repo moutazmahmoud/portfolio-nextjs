@@ -27,7 +27,6 @@ const en = {
     wave: "👋 Hi!",
     subtitle:
       "I work independently from idea to launch: I learn how your business runs, then build the system or website that saves you time and brings in more customers.",
-    currently: "Also a Software Engineer at",
     whatsapp: "Chat on WhatsApp",
     cv: "Download CV",
     seeWork: "See my work",
@@ -136,6 +135,64 @@ const en = {
     title: "Have a project in mind?",
     text: "Tell me what you need and I'll reply with a plan.",
     button: "Let's talk",
+  },
+  process: {
+    eyebrow: "How I work",
+    title: "From idea to launch in five steps",
+    // DRAFT(content): written by Claude, review
+    subtitle: "Clear steps, so you always know where your project stands and what comes next.",
+    // DRAFT(content): written by Claude, review. Durations intentionally omitted until confirmed.
+    steps: [
+      {
+        title: "Understand your business",
+        text: "I listen and learn how your business and customers work, then we agree on what to build.",
+      },
+      {
+        title: "Design",
+        text: "I design how the system or website looks and feels, and show it to you before any code is written.",
+      },
+      {
+        title: "Build",
+        text: "I build in stages and share progress as I go, so you can try it and give feedback.",
+      },
+      {
+        title: "Launch",
+        text: "I test everything carefully, then deploy on your domain and make sure it runs smoothly.",
+      },
+      {
+        title: "Support",
+        text: "I stay with you after launch: fixing issues and helping with changes and new features.",
+      },
+    ],
+  },
+  afterLaunch: {
+    eyebrow: "After launch",
+    title: "Your project is yours, and I'm with you after launch",
+    // DRAFT(content): written by Claude, review
+    subtitle: "Working with one developer can raise a few questions. Here are my answers.",
+    items: {
+      ownership: {
+        title: "Everything in your name",
+        // DRAFT(content): written by Claude, review
+        text: "The code, domain, hosting and service accounts are registered in your name and handed over to you, so you never need me to access your own project.",
+      },
+      support: {
+        title: "Support & maintenance after launch",
+        // DRAFT(content): support duration to be confirmed by the owner; currently "set in the agreement".
+        text: "A support period after launch to fix any issues that come up, with the length agreed together in writing.",
+      },
+      agreement: {
+        title: "A clear written agreement",
+        // DRAFT(content): written by Claude, review
+        text: "Scope, cost and delivery dates are written down before we start, so there are no surprises halfway.",
+      },
+      direct: {
+        title: "You talk to me directly",
+        // DRAFT(content): written by Claude, review
+        text: "No middlemen or account managers. Message me on WhatsApp and you reach the person building your project.",
+      },
+    },
+    whatsapp: "Message me on WhatsApp",
   },
   about: {
     eyebrow: "About me",

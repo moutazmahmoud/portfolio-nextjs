@@ -23,8 +23,8 @@ export default function Navbar({ dict, lang }: NavbarProps) {
       },
       { rootMargin: "-45% 0px -50% 0px" },
     );
-    // "experience" sits between work and services; treat it as part of work.
-    const ids = [...sectionIds, "experience"];
+    // Sections without their own nav link highlight their nearest parent link.
+    const ids = [...sectionIds, "experience", "process", "after-launch"];
     ids.forEach((id) => {
       const el = document.getElementById(id);
       if (el) observer.observe(el);
@@ -32,7 +32,12 @@ export default function Navbar({ dict, lang }: NavbarProps) {
     return () => observer.disconnect();
   }, []);
 
-  const current = active === "experience" ? "work" : active;
+  const current =
+    active === "experience"
+      ? "work"
+      : active === "process" || active === "after-launch"
+        ? "services"
+        : active;
 
   return (
     <nav className="sticky top-0 z-30 h-[61px] border-b border-white/5 bg-[#11071f]/70 backdrop-blur-xl">
