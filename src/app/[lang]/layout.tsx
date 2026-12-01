@@ -14,7 +14,6 @@ const plexArabic = IBM_Plex_Sans_Arabic({
 
 const naskh = Noto_Naskh_Arabic({
   subsets: ["arabic"],
-  weight: ["500", "700"],
   variable: "--font-naskh",
   display: "swap",
 });
